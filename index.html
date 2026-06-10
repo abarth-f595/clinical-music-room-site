@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clinical Music Room</title>
+    <meta
+      name="description"
+      content="Clinical Music Room - dystopian music works and reels."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="room" aria-labelledby="page-title">
+        <div class="room__copy">
+          <p class="eyebrow">Clinical Music Room</p>
+          <h1 id="page-title">Dystopia Works</h1>
+          <p class="lead">
+            断片化した祈り、閉じた扉、血塗られた夜。曲の欄をクリックすると、そのまま再生される。
+          </p>
+        </div>
+
+        <section class="player" aria-label="Selected work player">
+          <video
+            id="work-player"
+            class="player__video"
+            controls
+            playsinline
+            preload="metadata"
+            src="./works/inorenu-hane-no-shohosen.mp4"
+          ></video>
+          <div class="player__meta">
+            <span id="active-kicker">Now Playing</span>
+            <strong id="active-title">祈れぬ羽根の処方箋</strong>
+          </div>
+        </section>
+
+        <section class="works" aria-label="Works list">
+          <button
+            class="work-card is-active"
+            type="button"
+            data-src="./works/inorenu-hane-no-shohosen.mp4"
+            data-title="祈れぬ羽根の処方箋"
+          >
+            <span class="work-card__title">祈れぬ羽根の処方箋</span>
+            <span class="work-card__note">Prayer / poison / black wings</span>
+          </button>
+
+          <button
+            class="work-card"
+            type="button"
+            data-src="./works/utsuro-na-tobira-chapter-1.mp4"
+            data-title="虚ろな扉 第一章"
+          >
+            <span class="work-card__title">虚ろな扉 第一章</span>
+            <span class="work-card__note">Hollow door / chapter one</span>
+          </button>
+
+          <button
+            class="work-card"
+            type="button"
+            data-src="./works/wallachia-nightmare.mp4"
+            data-title="ワラキアの悪夢"
+          >
+            <span class="work-card__title">ワラキアの悪夢</span>
+            <span class="work-card__note">The Nightmare of Wallachia</span>
+          </button>
+        </section>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,181 @@
+:root {
+  color-scheme: dark;
+  --bg: #080706;
+  --panel: rgb(255 255 255 / 7%);
+  --panel-strong: rgb(255 255 255 / 12%);
+  --line: rgb(255 255 255 / 18%);
+  --line-strong: rgb(255 255 255 / 42%);
+  --text: #f6f1ea;
+  --muted: rgb(246 241 234 / 66%);
+  --accent: #b8192d;
+  --accent-soft: rgb(184 25 45 / 24%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--bg);
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  color: var(--text);
+  background:
+    linear-gradient(180deg, rgb(0 0 0 / 16%), rgb(0 0 0 / 62%)),
+    radial-gradient(circle at 50% 0%, rgb(184 25 45 / 22%), transparent 38%),
+    var(--bg);
+  font-family:
+    "Yu Gothic", "YuGothic", "Hiragino Kaku Gothic ProN", Meiryo, system-ui,
+    sans-serif;
+}
+
+button,
+video {
+  font: inherit;
+}
+
+.app {
+  width: min(100%, 1120px);
+  margin: 0 auto;
+  padding: 32px 18px 40px;
+}
+
+.room {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 420px);
+  gap: 28px;
+  align-items: start;
+}
+
+.room__copy {
+  grid-column: 1 / -1;
+  padding-top: 6px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(40px, 7vw, 86px);
+  line-height: 0.95;
+  letter-spacing: 0;
+}
+
+.lead {
+  max-width: 720px;
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.player {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #050505;
+}
+
+.player__video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  max-height: 680px;
+  background: #020202;
+  object-fit: contain;
+}
+
+.player__meta {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px 16px;
+  border-top: 1px solid var(--line);
+  background: rgb(0 0 0 / 44%);
+}
+
+.player__meta span {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.player__meta strong {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 18px;
+  letter-spacing: 0;
+}
+
+.works {
+  display: grid;
+  gap: 12px;
+}
+
+.work-card {
+  width: 100%;
+  min-height: 92px;
+  display: grid;
+  gap: 6px;
+  padding: 18px 18px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--text);
+  text-align: left;
+  background: var(--panel);
+  cursor: pointer;
+}
+
+.work-card:hover,
+.work-card:focus-visible,
+.work-card.is-active {
+  border-color: var(--line-strong);
+  background: var(--panel-strong);
+  outline: none;
+}
+
+.work-card.is-active {
+  box-shadow: inset 4px 0 0 var(--accent);
+}
+
+.work-card__title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+
+.work-card__note {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+  letter-spacing: 0;
+}
+
+@media (max-width: 760px) {
+  .app {
+    padding: 24px 14px 32px;
+  }
+
+  .room {
+    grid-template-columns: 1fr;
+  }
+
+  .player__video {
+    max-height: 62vh;
+  }
+}
