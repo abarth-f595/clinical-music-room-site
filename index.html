@@ -3,73 +3,144 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Clinical Music Room</title>
+    <title>臨床音楽室・ディストピア</title>
     <meta
       name="description"
-      content="Clinical Music Room - dystopian music works and reels."
+      content="痛み、記憶、反撃、祈りを音へ変換する架空研究室。"
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <main class="app">
-      <section class="room" aria-labelledby="page-title">
-        <div class="room__copy">
-          <p class="eyebrow">Clinical Music Room</p>
-          <h1 id="page-title">Dystopia Works</h1>
-          <p class="lead">
-            断片化した祈り、閉じた扉、血塗られた夜。曲の欄をクリックすると、そのまま再生される。
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="臨床音楽室・ディストピア">
+        <span class="brand__mark" aria-hidden="true">∴</span>
+        <span>臨床音楽室・ディストピア</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#concept">Concept</a>
+        <a href="#works">Works</a>
+        <a href="#room">Room</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero__copy">
+          <p class="section-kicker">Clinical Music Room / Dystopia</p>
+          <h1>壊れた世界に、<br />処方箋のような音楽を。</h1>
+          <p class="hero__lead">
+            「臨床音楽室・ディストピア」は、痛み・記憶・反撃・祈りを音に変換する架空研究室。<br />
+            聴く者の心拍に触れる、暗く、美しく、少し危険な音楽実験場。
           </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#works">作品を聴く</a>
+            <a class="button" href="#concept">世界観を見る</a>
+          </div>
         </div>
 
-        <section class="player" aria-label="Selected work player">
-          <video
-            id="work-player"
-            class="player__video"
-            controls
-            playsinline
-            preload="metadata"
-            src="./works/inorenu-hane-no-shohosen.mp4"
-          ></video>
-          <div class="player__meta">
-            <span id="active-kicker">Now Playing</span>
-            <strong id="active-title">祈れぬ羽根の処方箋</strong>
-          </div>
-        </section>
+        <div class="hero__seal" aria-label="臨床音楽室のエンブレム">
+          <img
+            class="seal-image"
+            src="./assets/clinical-music-room-dystopia.png"
+            alt="臨床音楽室・ディストピア"
+          />
+        </div>
+      </section>
 
-        <section class="works" aria-label="Works list">
-          <button
-            class="work-card is-active"
-            type="button"
-            data-src="./works/inorenu-hane-no-shohosen.mp4"
-            data-title="祈れぬ羽根の処方箋"
-          >
-            <span class="work-card__title">祈れぬ羽根の処方箋</span>
-            <span class="work-card__note">Prayer / poison / black wings</span>
-          </button>
+      <section id="concept" class="section section--concept">
+        <p class="section-kicker">Concept</p>
+        <h2>音楽は逃避じゃない。<br />傷口を測るための装置だ。</h2>
+        <div class="concept-grid">
+          <article class="concept-card">
+            <h3>臨床</h3>
+            <p>感情を観察し、痛みの輪郭を測定する。歌詞は問診票、メロディは心電図、沈黙は診断結果。</p>
+          </article>
+          <article class="concept-card">
+            <h3>音楽室</h3>
+            <p>ピアノ、ストリングス、ノイズ、合唱、歪んだギター。美しさと違和感を同じ部屋に閉じ込める。</p>
+          </article>
+          <article class="concept-card">
+            <h3>ディストピア</h3>
+            <p>壊れた世界を否定しない。灰の中で鳴る小さな音を拾い、次の扉へ進むための記録にする。</p>
+          </article>
+        </div>
+      </section>
 
-          <button
-            class="work-card"
-            type="button"
-            data-src="./works/utsuro-na-tobira-chapter-1.mp4"
-            data-title="虚ろな扉 第一章"
-          >
-            <span class="work-card__title">虚ろな扉 第一章</span>
-            <span class="work-card__note">Hollow door / chapter one</span>
-          </button>
+      <section id="works" class="section section--works">
+        <p class="section-kicker">Works</p>
+        <h2>処方された楽曲</h2>
 
-          <button
-            class="work-card"
-            type="button"
-            data-src="./works/wallachia-nightmare.mp4"
-            data-title="ワラキアの悪夢"
+        <div class="works-list" aria-label="作品一覧">
+          <a
+            class="work-row is-active"
+            href="https://www.instagram.com/reel/DZY6pCvNJwT/?utm_source=ig_web_copy_link&amp;igsh=MzRlODBiNWFlZA=="
+            target="_blank"
+            rel="noreferrer"
           >
-            <span class="work-card__title">ワラキアの悪夢</span>
-            <span class="work-card__note">The Nightmare of Wallachia</span>
-          </button>
-        </section>
+            <span class="work-row__number">01</span>
+            <span class="work-row__body">
+              <strong>祈れぬ羽根の処方箋</strong>
+              <small>救いではなく、毒でもいい。黒い羽根が檻を裂いていく。</small>
+            </span>
+            <span class="work-row__action">Listen</span>
+          </a>
+
+          <a
+            class="work-row"
+            href="https://www.instagram.com/reel/DZbNR_PNxC3/?utm_source=ig_web_copy_link&amp;igsh=MzRlODBiNWFlZA=="
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span class="work-row__number">02</span>
+            <span class="work-row__body">
+              <strong>《虚ろな扉》第一章：黒羽の夜</strong>
+              <small>夜を裂く黒い羽根。終焉さえも始まりの証として記録される。</small>
+            </span>
+            <span class="work-row__action">Listen</span>
+          </a>
+
+          <a
+            class="work-row"
+            href="https://www.instagram.com/reel/DZbMjFutOQr/?utm_source=ig_web_copy_link&amp;igsh=MzRlODBiNWFlZA=="
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span class="work-row__number">03</span>
+            <span class="work-row__body">
+              <strong>ワラキアの悪夢</strong>
+              <small>ゴシックな恐怖と荘厳な旋律。悪夢は、逃げるものではなく演奏するもの。</small>
+            </span>
+            <span class="work-row__action">Listen</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="room" class="section section--room">
+        <div>
+          <p class="section-kicker">The Room</p>
+          <h2>ここは治療室じゃない。<br />壊れたまま鳴る場所だ。</h2>
+        </div>
+        <div class="terminal" aria-label="room log">
+          <p>&gt; load emotional_archive</p>
+          <p>&gt; scan: loneliness / rage / memory</p>
+          <p>&gt; convert_to_music()</p>
+          <p class="terminal__accepted">&gt; output: prescription accepted</p>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <p class="section-kicker">Contact</p>
+        <h2>楽曲、映像、世界観制作の実験記録はここから。</h2>
+        <p>Instagram、YouTube、Xなどのリンクをここに配置できる。</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+          <a href="#" aria-label="X">X</a>
+        </div>
       </section>
     </main>
 
-    <script src="./script.js"></script>
+    <footer class="site-footer">© 2026 Clinical Music Room Dystopia</footer>
   </body>
 </html>

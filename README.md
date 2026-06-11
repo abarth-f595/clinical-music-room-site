@@ -8,13 +8,13 @@ Static Vercel-ready site for the music works.
 index.html
 styles.css
 script.js
-works/
+assets/
 ```
 
 ## Behavior
 
-Clicking anywhere on a work row switches the video player and starts playback.
-No small `LISTEN` target is required.
+Clicking anywhere on a work row opens the matching Instagram Reel.
+No local video hosting is required.
 
 ## Local Preview
 
